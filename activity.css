@@ -1,0 +1,18 @@
+body {
+    background-color: darkblue;
+
+}
+h2 {
+    color: brown;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.weather_info {
+    width: 300px;
+    border: 5px solid blue;
+    background-image: linear-gradient(to right,purple,skyblue);
+}
+.class {
+    width: 20px;
+    height: 20px;
+    animation: floatCloud 3s infinite alternate;
+}
